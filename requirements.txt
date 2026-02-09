@@ -1,0 +1,26 @@
+# Core LLM
+anthropic
+openai
+
+# Orchestration
+langgraph
+langchain
+langchain-anthropic
+langchain-openai
+
+# Database
+sqlalchemy
+chromadb
+
+# Web UI
+streamlit
+
+# Utilities
+python-dotenv
+pydantic
+requests
+
+# Development
+pytest
+black
+ruff
